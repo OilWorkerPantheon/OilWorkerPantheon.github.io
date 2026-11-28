@@ -49,6 +49,11 @@
         .game-card .novel-btn {
             align-self: flex-start;
         }
+
+        .game-card .novel-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
     </style>
 </head>
 <body>
@@ -89,6 +94,7 @@
                         <h3>Masquerade Dance</h3>
                         <p>After a tragic masquerade, you awaken trapped in a mansion that refuses to forget. Uncover its secrets, deceive the damned, and find a way out.</p>
                     </div>
+                    <button class="novel-btn" type="button" disabled>VIEW PROJECT</button>
                 </div>
             <!-- GAME 3: Toby Glitch -->
                 <div class="game-card">
@@ -97,6 +103,7 @@
                         <h3>Toby Glitch</h3>
                         <p>In a futuristic Medellín, a young girl and her dog face a rogue AI bringing twisted versions of Colombian legends to life.</p>
                     </div>
+                    <button class="novel-btn" type="button" disabled>VIEW PROJECT</button>
                 </div>
         </section>
     </main>
